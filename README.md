@@ -1,3 +1,5 @@
+> **Superseded (2026-12):** Active development has moved to the rewritten private repository `duguex/vasp-defect-sop` (with complex-defect generation extracted into `duguex/defect-complex-gen`). This repository is kept for historical reference.
+
 # vasp-sop
 
 **VASP point-defect high-throughput pipeline orchestrator** (v0.1.0, MIT).
